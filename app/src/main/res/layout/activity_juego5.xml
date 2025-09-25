@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#2C3E50"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".Juego5Activity">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🂠 Blackjack 21 🂠"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Dinero y apuesta -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tv_money"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dinero: 1000$"
+            android:textSize="18sp"
+            android:textColor="#27AE60"
+            android:layout_marginEnd="20dp"/>
+
+        <TextView
+            android:id="@+id/tv_bet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Apuesta: 100$"
+            android:textSize="18sp"
+            android:textColor="#F39C12"/>
+    </LinearLayout>
+
+    <!-- Dealer -->
+    <TextView
+        android:id="@+id/tv_dealer_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dealer: 0"
+        android:textSize="18sp"
+        android:textColor="#E74C3C"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/ll_dealer_cards"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#34495E"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#E67E22"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Jugador -->
+    <TextView
+        android:id="@+id/tv_player_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jugador: 0"
+        android:textSize="18sp"
+        android:textColor="#3498DB"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/ll_player_cards"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#34495E"
+        android:padding="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btn_hit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pedir carta"
+            android:backgroundTint="#27AE60"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="16dp"
+            android:padding="16dp"/>
+
+        <Button
+            android:id="@+id/btn_stand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Plantarse"
+            android:backgroundTint="#E74C3C"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"/>
+    </LinearLayout>
+
+    <!-- Botón para volver a jugar -->
+    <Button
+        android:id="@+id/btn_restart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nueva partida"
+        android:backgroundTint="#3498DB"
+        android:textColor="#FFFFFF"
+        android:layout_gravity="center"
+        android:padding="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/gameLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/canchadetennis"
+    tools:context=".juegos.Juego7Activity">
+
+    <!-- Paleta IA -->
+    <View
+        android:id="@+id/aiPaddle"
+        android:layout_width="80dp"
+        android:layout_height="20dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="60dp"
+        android:background="#FFFFFF" />
+
+    <!-- Paleta Jugador -->
+    <View
+        android:id="@+id/playerPaddle"
+        android:layout_width="80dp"
+        android:layout_height="20dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="60dp"
+        android:background="#FFFFFF" />
+
+    <!-- Pelota -->
+    <View
+        android:id="@+id/ball"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="#FFFF00"
+        android:layout_gravity="center" />
+
+    <!-- Marcador -->
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 : 0"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3"
+        android:textSize="24sp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Mensaje de punto o ganador -->
+    <TextView
+        android:id="@+id/pointMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:layout_gravity="center"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="3"
+        android:visibility="gone"/>
+
+    <!-- Menú inicial con modos y dificultad -->
+    <LinearLayout
+        android:id="@+id/menuLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selecciona Modo de Juego"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/startVsAiBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Jugador vs IA" />
+
+        <Button
+            android:id="@+id/start2PlayersBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Jugador vs Jugador" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dificultad IA"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/easyBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Fácil" />
+
+        <Button
+            android:id="@+id/mediumBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Medio" />
+
+        <Button
+            android:id="@+id/hardBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Difícil" />
+
+        <Button
+            android:id="@+id/resetGameBtn"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Reiniciar Juego"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Botón para volver al menú durante el juego -->
+    <Button
+        android:id="@+id/backToMenuBtn"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:text="Menú"
+        android:layout_gravity="top|start"
+        android:layout_margin="16dp"
+        android:backgroundTint="@android:color/holo_red_dark"
+        android:textColor="@android:color/white"
+        android:visibility="gone"/>
+
+    <!-- Nuevo botón para reiniciar después de terminar partida -->
+    <Button
+        android:id="@+id/restartAfterWinBtn"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:text="Reiniciar"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:textColor="@android:color/white"
+        android:visibility="gone"/>
+
+</FrameLayout>
